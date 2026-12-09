@@ -1,0 +1,5 @@
+body { font-family: system-ui, sans-serif; background: #e8eee9; color: #172b20; margin: 0; }
+main { max-width: 640px; margin: 2rem auto; padding: 1rem; }
+#hand { display: flex; gap: .75rem; flex-wrap: wrap; }
+#hand button, #pile { background: white; border: 1px solid #87978c; border-radius: 8px; padding: 1rem; font-size: 1.4rem; width: 5rem; text-align: center; }
+button { cursor: pointer; }
